@@ -4354,8 +4354,8 @@ body.home-1 .zirox-pre-loader .loading span::after {
 .zirox-team-item__info {
   position: absolute;
   background-color: #DA242B;
-  padding: 10px 0;
-  width: 70%;
+  padding: 0px 0px;
+  width: 75%;
   bottom: 0;
   left: 50%;
   -ms-transform: translateX(-50%);
